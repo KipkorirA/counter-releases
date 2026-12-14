@@ -1,8 +1,8 @@
-version: 1.0.3
+version: 1.0.4
 files:
   - url: H-Counter-Setup.exe
-    sha512: qPiFL4zIonFJrAjFI2/JGM7Zz7GNYNlgr/GlsGvLFiB3uJOKTFfK+dmuqhm0ZU4iHwnGMe+FwX5XJ94vzqaqcg==
-    size: 85820049
+    sha512: SWYCwI3SH9emdSxy9YYmEoYs8tkEgm5rA/O20WxpjktLXL8hPgD9ibUsBbcEUYSVc6MgfC+e95GhCuYPOxp7cQ==
+    size: 85820245
 path: H-Counter-Setup.exe
-sha512: qPiFL4zIonFJrAjFI2/JGM7Zz7GNYNlgr/GlsGvLFiB3uJOKTFfK+dmuqhm0ZU4iHwnGMe+FwX5XJ94vzqaqcg==
-releaseDate: '2026-12-12T09:38:45.565Z'
+sha512: SWYCwI3SH9emdSxy9YYmEoYs8tkEgm5rA/O20WxpjktLXL8hPgD9ibUsBbcEUYSVc6MgfC+e95GhCuYPOxp7cQ==
+releaseDate: '2026-12-14T08:05:36.656Z'
